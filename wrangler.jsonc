@@ -1,7 +1,0 @@
-{
-	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "blog-kzhrk-com",
-	"main": "@tanstack/react-start/server-entry",
-	"compatibility_date": "2026-11-23",
-	"compatibility_flags": ["nodejs_compat"],
-}

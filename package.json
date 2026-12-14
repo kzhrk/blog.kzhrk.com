@@ -6,14 +6,15 @@
 		"dev": "vite dev",
 		"build": "vite build",
 		"preview": "pnpm build && vite preview",
-		"deploy": "pnpm build && wrangler deploy",
+		"deploy": "cf deploy",
 		"lint": "oxlint",
 		"lint:fix": "oxlint --fix",
 		"format": "oxfmt",
 		"format:check": "oxfmt --check",
 		"typecheck": "tsc --noEmit",
 		"test": "vitest run",
-		"test:watch": "vitest"
+		"test:watch": "vitest",
+		"cf-typegen": "cf workers types"
 	},
 	"dependencies": {
 		"@tanstack/react-router": "^1.170.46",
@@ -26,7 +27,7 @@
 		"react-dom": "^19.3.1"
 	},
 	"devDependencies": {
-		"@cloudflare/vite-plugin": "^1.70.1",
+		"@cloudflare/vite-plugin": "^2.0.3",
 		"@testing-library/dom": "^10.4.2",
 		"@testing-library/react": "^16.1.0",
 		"@types/node": "26.6.11",
@@ -34,14 +35,14 @@
 		"@types/react-dom": "^19.3.0",
 		"@vitejs/plugin-react": "^6.3.0",
 		"autoprefixer": "^10.4.23",
+		"cf": "^1.1.0",
 		"happy-dom": "^21.0.4",
 		"oxfmt": "^0.82.0",
 		"oxlint": "^1.95.0",
 		"postcss": "^8.5.6",
 		"typescript": "^7.0.2",
 		"vite": "^8.4.0",
-		"vitest": "^5.1.1",
-		"wrangler": "^4.173.1"
+		"vitest": "^5.1.1"
 	},
 	"devEngines": {
 		"packageManager": {
