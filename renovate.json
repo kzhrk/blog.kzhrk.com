@@ -2,5 +2,12 @@
 	"$schema": "https://docs.renovatebot.com/renovate-schema.json",
 	"extends": ["config:recommended"],
 	"timezone": "Asia/Tokyo",
-	"schedule": ["* 9 * * *"]
+	"schedule": ["* 9 * * *"],
+	"packageRules": [
+		{
+			"description": "@cloudflare/vite-plugin は wrangler を peer dependency として要求するため同じ PR で更新する",
+			"groupName": "cloudflare",
+			"matchPackageNames": ["wrangler", "@cloudflare/vite-plugin"]
+		}
+	]
 }

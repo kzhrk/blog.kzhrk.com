@@ -1,0 +1,14 @@
+name: build
+
+on:
+  pull_request:
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - name: Setup
+        uses: $/.github/workflows/setup
+      - name: build
+        run: pnpm build
