@@ -83,5 +83,5 @@ Set the following environment variables in `.env` or GitHub Secrets:
 │   └── types/          # TypeScript type definitions
 ├── docs/               # Implementation plans
 ├── vite.config.ts      # Vite / TanStack Start configuration
-└── wrangler.jsonc      # Cloudflare Workers configuration
+└── cloudflare.config.ts # Cloudflare Workers configuration
 ```

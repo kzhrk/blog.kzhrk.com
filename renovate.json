@@ -5,9 +5,9 @@
 	"schedule": ["* 9 * * *"],
 	"packageRules": [
 		{
-			"description": "@cloudflare/vite-plugin は wrangler を peer dependency として要求するため同じ PR で更新する",
+			"description": "cf と @cloudflare/vite-plugin はビルド出力の互換性を保つため同じ PR で更新する",
 			"groupName": "cloudflare",
-			"matchPackageNames": ["wrangler", "@cloudflare/vite-plugin"]
+			"matchPackageNames": ["cf", "@cloudflare/vite-plugin"]
 		}
 	]
 }
