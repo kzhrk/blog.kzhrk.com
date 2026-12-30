@@ -3,7 +3,8 @@ description: Setup Node.js environment and install dependencies
 runs:
   using: "composite"
   steps:
-    - uses: pnpm/setup@v3.2.0
+    # コミット SHA は actions.lock で固定している（zizmor は複合アクション内の参照をロックと照合しない）
+    - uses: pnpm/setup@v3.2.0 # zizmor: ignore[unpinned-uses]
       with:
         cache: true
         require-lockfile: true
