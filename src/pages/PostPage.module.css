@@ -93,6 +93,12 @@
 	margin: 2.2em 0 0.5em;
 }
 
+.html h4 {
+	font-size: 1.05rem;
+	font-weight: 600;
+	margin: 1.8em 0 0.4em;
+}
+
 .html :global(.heading) {
 	display: flex;
 	flex-wrap: wrap;
