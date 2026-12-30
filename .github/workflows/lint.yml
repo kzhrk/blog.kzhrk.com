@@ -3,11 +3,17 @@ name: lint
 on:
   pull_request:
 
+permissions: {}
+
 jobs:
   run:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
       - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
       - name: Setup
         uses: $/.github/workflows/setup
       - name: lint
