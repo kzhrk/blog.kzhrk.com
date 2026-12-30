@@ -9,3 +9,6 @@ overrides:
   nanoid@<3.3.18: ^3.3.18
   postcss@<=8.5.22: ^8.5.23
   source-map-js@>=1.0.0 <1.2.2: ^1.2.2
+# 公開から 24 時間（分単位）未満のバージョンを拒否する。
+# renovate.json の minimumReleaseAge と揃えること
+minimumReleaseAge: 1440
