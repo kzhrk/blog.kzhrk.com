@@ -11,7 +11,7 @@ summary: W3C の RSS を購読していて気づいた、仕様以外の文書�
 
 ## W3C が発行する文書の種類
 
-W3C の文書がどういう手続きで発行されるかは、[W3C Process Document](https://www.w3.org/policies/process/) に定められている。この記事では 2026年12月10日版を参照した。
+W3C の文書がどういう手続きで発行されるかは、[W3C Process Document](https://www.w3.org/policies/process/) に定められている。この記事では 2025年8月18日版を参照した。
 
 Process Document の「6.1. Types of Technical Reports」によると、W3C が発行する技術文書 (Technical Report) は大きく3種類に分かれる。
 
