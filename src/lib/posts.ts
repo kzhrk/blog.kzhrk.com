@@ -3,12 +3,7 @@ import matter from "gray-matter";
 import type { Metadata, Post, PostSummary } from "@/types";
 import { parseMarkdown } from "./markdown";
 import { postFilenames, postFiles } from "./postFiles";
-
-function filenameToSlug(filename: string): string {
-	return filename
-		.replace(/\.md$/, "")
-		.replace(/(\d+)-(\d+)-(\d+)-([\w|-]+)/, "$1/$2/$3/$4");
-}
+import { filenameToSlug } from "./slug";
 
 function slugToFilename(slug: string): string {
 	return slug.replace(/\//g, "-");

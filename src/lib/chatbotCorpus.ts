@@ -2,6 +2,7 @@ import { format, parseISO } from "date-fns";
 import matter from "gray-matter";
 import type { Metadata } from "@/types";
 import { postFilenames, postFiles } from "./postFiles";
+import { filenameToSlug } from "./slug";
 
 export interface ChatbotCorpusEntry {
 	slug: string;
@@ -34,12 +35,6 @@ export function stripMarkdown(content: string): string {
 function buildDescription(body: string): string {
 	if (body.length <= 120) return body;
 	return `${body.slice(0, 120)}…`;
-}
-
-function filenameToSlug(filename: string): string {
-	return filename
-		.replace(/\.md$/, "")
-		.replace(/(\d+)-(\d+)-(\d+)-([\w|-]+)/, "$1/$2/$3/$4");
 }
 
 function formatDate(value: string | Date): string {

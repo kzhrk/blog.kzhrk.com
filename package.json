@@ -14,7 +14,8 @@
 		"typecheck": "tsc --noEmit",
 		"test": "vitest run",
 		"test:watch": "vitest",
-		"cf-typegen": "cf workers types"
+		"cf-typegen": "cf workers types",
+		"post-to-x": "node scripts/post-to-x.ts"
 	},
 	"dependencies": {
 		"@tanstack/react-router": "^1.170.46",
