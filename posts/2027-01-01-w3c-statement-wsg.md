@@ -7,7 +7,7 @@ summary: W3C の RSS を購読していて気づいた、仕様以外の文書�
 
 会社の Slack の times チャンネルで、W3C の RSS を購読している。流れてくる記事を眺めているうちに、W3C が発行している文書は Web 標準の仕様だけではないことに気づいた。
 
-去年の RSS のなかで特に気になったのが、Web Sustainability Guidelines (WSG) を W3C Statement にするという提案だった。W3C Statement とは何なのか、WSG には何が書いてあるのか。今年はこのあたりを読んでいこうと思っているので、所信表明としてまとめておく。
+去年の RSS のなかで特に気になったのが、Web Sustainability Guidelines (WSG) を W3C Statement にするという提案だった。W3C Statement とは何なのか、WSG には何が書いてあるのか。調べたことを、とりあえずまとめておく。
 
 ## W3C が発行する文書の種類
 
@@ -55,7 +55,7 @@ Registry は、値の衝突や重複を避けるために、値やデータの�
 
 ## W3C Statement とは
 
-今回気になった W3C Statement は、Process Document の「6.4.3. Elevating Group Notes to W3C Statement status」で次のように定義されている。
+今回気になった W3C Statement は、Process Document の「[6.4.3. Elevating Group Notes to W3C Statement status](https://www.w3.org/policies/process/#w3c-statement)」で次のように定義されている。
 
 > A W3C Statement is a Note that has been endorsed by W3C as a whole.
 
@@ -78,7 +78,11 @@ Group Note を W3C Statement に昇格させるには、グループは次のこ
 
 [Web Sustainability Guidelines (WSG)](https://www.w3.org/TR/web-sustainability-guidelines/) は、デジタルプロダクトやサービスをより持続可能にするための推奨事項をまとめたガイドラインだ。Abstract には、地球 (planet)、人 (people)、繁栄 (prosperity) への影響を扱うと書かれている。この3つは PPP と略される。
 
-サステナビリティと聞くと二酸化炭素の排出量を思い浮かべるが、WSG が扱う範囲はもっと広い。そのことは見出しを眺めるだけでもわかる。
+サステナビリティと聞くと二酸化炭素の排出量を思い浮かべるが、WSG が扱う範囲はもっと広い。WSG のいうサステナビリティは、SDGs のそれに近い。
+
+SDGs は環境だけの目標ではない。持続可能な開発には、経済成長、社会の福祉、環境の保護を統合することが必要だという考え方に立っている。WSG は Background の章で、このガイドラインは SDGs の価値観にもとづいていると書いている。地球、人、繁栄という PPP の3つも、SDGs の環境、社会、経済にそのまま対応している。
+
+違うのは対象と粒度だ。SDGs は国や社会全体に向けた17の目標で、WSG はデジタルプロダクトやサービスに対象を絞り、達成基準という実践できる形に落とし込んでいる。WSG には、デジタルの実践を SDGs のターゲットに対応づけるという説明もある。SDGs を Web の現場の言葉に翻訳したものが WSG だと理解した。
 
 ## WSG の構成
 
@@ -100,7 +104,7 @@ WSG の見出しをひととおり読んで、全体の構成をまとめた。�
 - **Success Criteria**: 実行可能な形で書かれた達成基準
 - **Additional Information**: 達成基準を満たす例や、関連する分野を示すタグ
 
-WCAG に近い構造なので、WCAG を読んだことがあれば読み進めやすそうだ。
+ガイドラインの下に達成基準が並ぶ構造は、WCAG に近い。
 
 ### Introduction
 
@@ -137,6 +141,8 @@ UX デザインに関する17個のガイドライン。影響の評価から、
 17. Provide cross-platform compatibility support（クロスプラットフォームの互換性を提供する）
 
 ダークパターンやエンゲージメントを狙った設計を避けることが、サステナビリティの文脈で語られているのがおもしろい。
+
+見出しを読んでいて、このカテゴリは WCAG と重なる部分が多そうだと感じた。実際、WSG は付録の Considerations で、User Experience Design のカテゴリ全体をアクセシビリティに関係するものとして挙げている。17個のガイドラインすべてに Accessibility のタグもついている。わかりやすいナビゲーションを用意する、アニメーションを制御しやすくするといった項目は、アクセシビリティの文脈でもよく聞く話だ。WSG 自身も、WCAG と足並みをそろえていると書いている。それだけに、このカテゴリについて WCAG との違いを考えるのは難しい。
 
 ### Web Development
 
@@ -217,15 +223,15 @@ Web 開発に関する16個のガイドライン。僕の仕事にいちばん�
 
 補足資料として、各ガイドラインの影響を people、planet、prosperity の3つの観点で評価した [WSG Impact Ratings](https://www.w3.org/TR/wsg-ir/) もある。
 
-## これから読んでいくもの
+## 見出しを読んでのまとめ
 
-見出しを読んだだけでも、WSG が扱う範囲の広さはわかった。ただ、見出しだけでは具体的に何をすればいいのかまではわからない。
+見出しを読んだだけでも、WSG が扱う範囲の広さはわかった。二酸化炭素の排出量だけでなく、ユーザーへの誠実さ、依存パッケージやサプライヤーとの付き合い方、組織の運営までが、サステナビリティとしてまとめられている。
 
-今年は、気になったガイドラインを実際に読んで、感想をこのブログに書いていこうと思っている。まずは仕事に近い Web Development のカテゴリから読みはじめるつもりだ。いまのところ気になっているのは次のあたりだ。
+ただ、見出しだけでは具体的に何をすればいいのかまではわからない。気になったガイドラインは次のあたりだ。仕事に近い Web Development のものが多い。
 
 - Use sustainable JavaScript and APIs
 - Use media queries that support sustainability goals
 - Structure metadata for machine readability
 - Establish responsible practices around AI and emerging or disruptive technologies
 
-WSG が W3C Statement になるかどうかは、Advisory Committee Review の結果しだいだ。RSS で続報を追いながら、少しずつ読み進めていく。
+WSG が W3C Statement になるかどうかは、Advisory Committee Review の結果しだいだ。RSS で続報を追っていく。
