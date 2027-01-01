@@ -1,5 +1,5 @@
 ---
-title: W3C Statement と Web Sustainability Guidelines を読みはじめる
+title: W3C Statement と Web Sustainability Guidelines の見出しを読む
 date: 2027-01-01
 tags: [技術]
 summary: W3C の RSS を購読していて気づいた、仕様以外の文書である W3C Statement について整理した。あわせて、W3C Statement への昇格が提案された Web Sustainability Guidelines (WSG) の見出しをひととおり読み、全体の構成をまとめる。
