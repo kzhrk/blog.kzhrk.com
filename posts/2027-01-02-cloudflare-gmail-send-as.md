@@ -73,6 +73,8 @@ resource "cloudflare_email_routing_rule" "mail" {
 }
 ```
 
+ダッシュボードですでに Email Routing を有効にしてある場合は、apply の前に `terraform import` で既存の設定を取り込んでおく。
+
 ここでつまずいた点が 3 つあった。
 
 ### ルートドメインでは name を指定しない
