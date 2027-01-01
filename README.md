@@ -70,6 +70,25 @@ Set the following environment variables in `.env` or GitHub Secrets:
 | `CLOUDFLARE_ACCOUNT_ID` | Cloudflare account ID |
 | `CLOUDFLARE_API_TOKEN` | Cloudflare API token with Workers permissions |
 
+### Posting new articles to X
+
+When a push to `main` adds a file under `posts/`, the `deploy` workflow posts its title and URL to X ([@kzhrk0430](https://x.com/kzhrk0430)) after the deploy succeeds. Drafts (`draft: true`) are skipped.
+
+Set the following GitHub Secrets (OAuth 1.0a keys of an X developer app with **Read and write** permission, with the access token issued for @kzhrk0430):
+
+| Secret | Description |
+|--------|-------------|
+| `X_API_KEY` | API key (consumer key) |
+| `X_API_KEY_SECRET` | API key secret (consumer secret) |
+| `X_ACCESS_TOKEN` | Access token |
+| `X_ACCESS_TOKEN_SECRET` | Access token secret |
+
+To preview the post text without posting:
+
+```bash
+DRY_RUN=1 pnpm post-to-x posts/2026-12-31-review-2026.md
+```
+
 ## Project Structure
 
 ```

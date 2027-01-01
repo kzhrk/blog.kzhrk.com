@@ -23,3 +23,37 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
+  post-to-x:
+    # デプロイ完了後に実行し、公開済みの URL を投稿する
+    needs: deploy
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          # push 前後の差分を取るために履歴が必要
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Find new posts
+        id: posts
+        run: |
+          files=$(git diff --diff-filter=A --name-only "$BEFORE" "$AFTER" -- 'posts/*.md' | tr '\n' ' ')
+          echo "files=$files" >> "$GITHUB_OUTPUT"
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+      - name: Setup
+        if: steps.posts.outputs.files != ''
+        uses: $/.github/workflows/setup
+      - name: Post to X
+        if: steps.posts.outputs.files != ''
+        run: pnpm post-to-x $FILES
+        env:
+          FILES: ${{ steps.posts.outputs.files }}
+          X_USERNAME: kzhrk0430
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_KEY_SECRET: ${{ secrets.X_API_KEY_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
