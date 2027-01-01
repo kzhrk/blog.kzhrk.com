@@ -6,8 +6,8 @@
 import { readFile } from "node:fs/promises";
 import { basename } from "node:path";
 import { pathToFileURL } from "node:url";
-import matter from "gray-matter";
 import { SITE_URL } from "../src/lib/constants.ts";
+import { parseFrontmatter } from "../src/lib/frontmatter.ts";
 import { filenameToSlug } from "../src/lib/slug.ts";
 import { requireEnv, rotateRefreshToken } from "./x-oauth.ts";
 
@@ -75,10 +75,7 @@ async function main(files: string[]): Promise<void> {
 	const dryRun = Boolean(process.env.DRY_RUN);
 	const texts: string[] = [];
 	for (const file of files) {
-		const { data } = matter(await readFile(file, "utf8"));
-		if (typeof data.title !== "string" || data.title === "") {
-			throw new Error(`${file} に title がありません`);
-		}
+		const { data } = parseFrontmatter(await readFile(file, "utf8"));
 		texts.push(buildPostText(data.title, postUrl(file)));
 	}
 

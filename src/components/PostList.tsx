@@ -16,18 +16,10 @@ interface PostListProps {
 
 type YearGroup = [string, PostSummary[]];
 
-function getDateParts(date: string | Date) {
-	const d = typeof date === "string" ? new Date(date) : date;
-	const year = String(d.getFullYear());
-	const month = String(d.getMonth() + 1).padStart(2, "0");
-	const day = String(d.getDate()).padStart(2, "0");
+/** frontmatter の date（YYYY-MM-DD）を年・月・日に分ける */
+function getDateParts(date: string) {
+	const [year, month, day] = date.split("-");
 	return { year, month, day };
-}
-
-// frontmatter の date は YAML の解析結果として Date で渡ってくる。
-// String(Date) は "Sat Nov 07 2026 …" になり文字列比較では日付順にならないため、時刻で比較する。
-function toTime(date: string | Date): number {
-	return new Date(date).getTime();
 }
 
 function groupByYear(posts: PostSummary[]): YearGroup[] {
@@ -58,7 +50,8 @@ export function PostList({
 	onSelectTag,
 }: PostListProps) {
 	const sortedPosts = useMemo(
-		() => posts.toSorted((a, b) => toTime(b.date) - toTime(a.date)),
+		// YYYY-MM-DD は文字列のまま比較しても日付順になる
+		() => posts.toSorted((a, b) => b.date.localeCompare(a.date)),
 		[posts],
 	);
 

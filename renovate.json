@@ -10,12 +10,6 @@
 			"description": "cf と @cloudflare/vite-plugin はビルド出力の互換性を保つため同じ PR で更新する",
 			"groupName": "cloudflare",
 			"matchPackageNames": ["cf", "@cloudflare/vite-plugin"]
-		},
-		{
-			"description": "gray-matter が js-yaml 3 系の API に依存しているため、js-yaml（pnpm の overrides を含む）のメジャー更新を行わない",
-			"matchDepNames": ["/^js-yaml(@.*)?$/"],
-			"matchUpdateTypes": ["major"],
-			"enabled": false
 		}
 	]
 }

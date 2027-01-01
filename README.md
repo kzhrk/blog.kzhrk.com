@@ -7,7 +7,7 @@ Personal blog built with TanStack Start and deployed to Cloudflare Workers.
 - **Framework**: TanStack Start (React 19, Vite)
 - **Styling**: CSS Modules + PostCSS (autoprefixer)
 - **Deployment**: Cloudflare Workers (static assets + Worker, via @cloudflare/vite-plugin)
-- **Content**: Markdown files with gray-matter frontmatter
+- **Content**: Markdown files with YAML-style frontmatter (parsed by `src/lib/frontmatter.ts`)
 - **Lint / Format**: oxlint, oxfmt
 - **Type check**: TypeScript 7
 - **Test**: Vitest 5
