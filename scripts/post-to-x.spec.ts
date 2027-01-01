@@ -1,10 +1,5 @@
 import { describe, expect, it } from "vitest";
-import {
-	buildPostText,
-	oauthHeader,
-	postUrl,
-	weightedLength,
-} from "./post-to-x.ts";
+import { buildPostText, postUrl, weightedLength } from "./post-to-x.ts";
 
 describe("weightedLength", () => {
 	it("半角は 1、全角は 2 として数える", () => {
@@ -35,27 +30,5 @@ describe("postUrl", () => {
 		expect(postUrl("posts/2026-12-31-review-2026.md")).toBe(
 			"https://blog.kzhrk.com/posts/2026/12/31/review-2026",
 		);
-	});
-});
-
-describe("oauthHeader", () => {
-	it("OAuth 1.0a の署名を生成する", () => {
-		const header = oauthHeader(
-			"POST",
-			"https://api.x.com/2/tweets",
-			{
-				apiKey: "key",
-				apiKeySecret: "key secret!",
-				accessToken: "tok-en",
-				accessTokenSecret: "token/secret",
-			},
-			"nonce123",
-			"1700000000",
-		);
-		// 期待値は Python の hmac で別途計算したもの
-		expect(header).toContain(
-			`oauth_signature="${encodeURIComponent("hZpppFvpqy0Drb7xhEvM8SCtF+w=")}"`,
-		);
-		expect(header.startsWith('OAuth oauth_consumer_key="key", ')).toBe(true);
 	});
 });

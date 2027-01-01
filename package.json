@@ -15,7 +15,9 @@
 		"test": "vitest run",
 		"test:watch": "vitest",
 		"cf-typegen": "cf workers types",
-		"post-to-x": "node scripts/post-to-x.ts"
+		"post-to-x": "node scripts/post-to-x.ts",
+		"refresh-x-token": "node scripts/refresh-x-token.ts",
+		"x-authorize": "node scripts/x-authorize.ts"
 	},
 	"dependencies": {
 		"@tanstack/react-router": "^1.170.46",

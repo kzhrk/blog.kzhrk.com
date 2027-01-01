@@ -12,6 +12,9 @@ workflows:
     '.github/workflows/lint.yml':
         - 'actions/checkout@v7.0.1'
         - 'pnpm/setup@v3.2.0'
+    '.github/workflows/refresh-x-token.yml':
+        - 'actions/checkout@v7.0.1'
+        - 'pnpm/setup@v3.2.0'
     '.github/workflows/test.yml':
         - 'actions/checkout@v7.0.1'
         - 'pnpm/setup@v3.2.0'
