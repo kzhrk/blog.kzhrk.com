@@ -11,9 +11,9 @@ summary: W3C の RSS を購読していて気づいた、仕様以外の文書�
 
 ## W3C が発行する文書の種類
 
-W3C の文書がどういう手続きで発行されるかは、[W3C Process Document](https://www.w3.org/policies/process/) に定められている。この記事では 2025年8月18日版を参照した。
+W3C の文書がどういう手続きで発行されるかは、[W3C Process Document](https://www.w3.org/policies/process/) に定められている。この記事では 2025 年 8 月 18 日版を参照した。
 
-Process Document の「6.1. Types of Technical Reports」によると、W3C が発行する技術文書 (Technical Report) は大きく3種類に分かれる。
+Process Document の「6.1. Types of Technical Reports」によると、W3C が発行する技術文書 (Technical Report) は大きく 3 種類に分かれる。
 
 - **Recommendations**: Web の標準となる、規範的な仕様やガイドライン
 - **Notes**: 仕様以外の情報をまとめた文書。ユースケースやベストプラクティスなど
@@ -31,7 +31,7 @@ RSS でよく見かける Working Draft や Candidate Recommendation は、仕�
 | Candidate Recommendation | CR | Working Group の技術的な要件を満たし、広いレビューを受けた文書。最終レビューと実装経験の収集のために公開される |
 | W3C Recommendation | REC | 合意形成を経て、W3C と W3C メンバーの支持を得た仕様。W3C が Web の標準として広く使われることを推奨する |
 
-Candidate Recommendation には、Candidate Recommendation Snapshot (CRS) と Candidate Recommendation Draft (CRD) の2つの形がある。Snapshot は特許ポリシー上のレビュー対象になる版で、Draft は次の Snapshot に向けた変更をレビューしてもらうための版だ。
+Candidate Recommendation には、Candidate Recommendation Snapshot (CRS) と Candidate Recommendation Draft (CRD) の 2 つの形がある。Snapshot は特許ポリシー上のレビュー対象になる版で、Draft は次の Snapshot に向けた変更をレビューしてもらうための版だ。
 
 以前は CR と REC のあいだに Proposed Recommendation (PR) という段階があったが、現在の Process Document では廃止された用語として扱われている。
 
@@ -74,19 +74,19 @@ Group Note を W3C Statement に昇格させるには、グループは次のこ
 
 ## Web Sustainability Guidelines が W3C Statement に提案された
 
-2026年12月22日、W3C のニュースに「[Proposal to endorse Web Sustainability Guidelines (WSG) as a W3C Statement](https://www.w3.org/news/2026/proposal-to-endorse-web-sustainability-guidelines-wsg-as-a-w3c-statement/)」という記事が掲載された。Sustainable Web Interest Group が Group Note として発行した WSG を、W3C Statement に進めるという提案だ。
+2026 年 12 月 22 日、W3C のニュースに「[Proposal to endorse Web Sustainability Guidelines (WSG) as a W3C Statement](https://www.w3.org/news/2026/proposal-to-endorse-web-sustainability-guidelines-wsg-as-a-w3c-statement/)」という記事が掲載された。Sustainable Web Interest Group が Group Note として発行した WSG を、W3C Statement に進めるという提案だ。
 
-[Web Sustainability Guidelines (WSG)](https://www.w3.org/TR/web-sustainability-guidelines/) は、デジタルプロダクトやサービスをより持続可能にするための推奨事項をまとめたガイドラインだ。Abstract には、地球 (planet)、人 (people)、繁栄 (prosperity) への影響を扱うと書かれている。この3つは PPP と略される。
+[Web Sustainability Guidelines (WSG)](https://www.w3.org/TR/web-sustainability-guidelines/) は、デジタルプロダクトやサービスをより持続可能にするための推奨事項をまとめたガイドラインだ。Abstract には、地球 (planet)、人 (people)、繁栄 (prosperity) への影響を扱うと書かれている。この 3 つは PPP と略される。
 
 サステナビリティと聞くと二酸化炭素の排出量を思い浮かべるが、WSG が扱う範囲はもっと広い。WSG のいうサステナビリティは、SDGs のそれに近い。
 
-SDGs は環境だけの目標ではない。持続可能な開発には、経済成長、社会の福祉、環境の保護を統合することが必要だという考え方に立っている。WSG は Background の章で、このガイドラインは SDGs の価値観にもとづいていると書いている。地球、人、繁栄という PPP の3つも、SDGs の環境、社会、経済にそのまま対応している。
+SDGs は環境だけの目標ではない。持続可能な開発には、経済成長、社会の福祉、環境の保護を統合することが必要だという考え方に立っている。WSG は Background の章で、このガイドラインは SDGs の価値観にもとづいていると書いている。地球、人、繁栄という PPP の 3 つも、SDGs の環境、社会、経済に対応していると読める。
 
-違うのは対象と粒度だ。SDGs は国や社会全体に向けた17の目標で、WSG はデジタルプロダクトやサービスに対象を絞り、達成基準という実践できる形に落とし込んでいる。WSG には、デジタルの実践を SDGs のターゲットに対応づけるという説明もある。SDGs を Web の現場の言葉に翻訳したものが WSG だと理解した。
+違うのは対象と粒度だ。SDGs は国や社会全体に向けた 17 の目標で、WSG はデジタルプロダクトやサービスに対象を絞り、達成基準という実践できる形に落とし込んでいる。WSG には、デジタルの実践を SDGs のターゲットに対応づけるという説明もある。SDGs を Web の現場の言葉に翻訳したものが WSG だと理解した。
 
 ## WSG の構成
 
-WSG の見出しをひととおり読んで、全体の構成をまとめた。ガイドラインは4つのカテゴリに分かれていて、合計で71個ある。それぞれのガイドラインには、達成基準 (Success Criterion) が1つ以上ついている。
+WSG の見出しをひととおり読んで、全体の構成をまとめた。ガイドラインは 4 つのカテゴリに分かれていて、合計で 71 個ある。それぞれのガイドラインには、達成基準 (Success Criterion) が 1 つ以上ついている。
 
 | カテゴリ | ガイドライン | 達成基準 |
 | --- | --- | --- |
@@ -98,7 +98,7 @@ WSG の見出しをひととおり読んで、全体の構成をまとめた。�
 
 数は、執筆時点で GitHub に公開されているエディターズドラフトを数えたものだ。
 
-各ガイドラインは3つの層で書かれている。
+各ガイドラインは 3 つの層で書かれている。
 
 - **Guideline**: 高いレベルの目標
 - **Success Criteria**: 実行可能な形で書かれた達成基準
@@ -111,16 +111,16 @@ WSG の見出しをひととおり読んで、全体の構成をまとめた。�
 ガイドラインの前に、WSG の位置づけを説明する章がある。
 
 - **Background on WSG**: WSG の背景。国連の持続可能な開発目標 (SDGs) の価値観にもとづいている
-- **WSG layers of guidance**: 上に書いた3つの層と4つのカテゴリの説明
+- **WSG layers of guidance**: 上に書いた 3 つの層と 4 つのカテゴリの説明
 - **Testing and metrics**: テストと計測。サーバーやネットワークの消費電力のデータが不完全であることなど、計測の難しさにも触れている
-- **Conformance**: 適合の考え方。適合の主張は任意で、全体への適合は該当する達成基準の80%を満たすことが条件になっている。グリーンウォッシングを避けるための注意もある
+- **Conformance**: 適合の考え方。適合の主張は任意で、全体への適合は該当する達成基準の 80% を満たすことが条件になっている。グリーンウォッシングを避けるための注意もある
 - **Relationships**: WCAG や Ethical Web Principles、GRI など、ほかの文書や標準との関係
 
-Testing and metrics に出てくる「carbon tunnel vision」という言葉が印象に残った。炭素の排出量だけを見て、電子廃棄物や水の使用、人や社会への影響を見落としてしまうことを指している。
+Testing and metrics に出てくる「carbon tunnel vision」という言葉が印象に残った。炭素の排出量だけを見て、廃棄物や電子廃棄物、水の使用を見落としてしまうことを指している。
 
 ### User Experience Design
 
-UX デザインに関する17個のガイドライン。影響の評価から、ユーザーの注意を奪わない設計、メディアやフォントの最適化、テストまでが並ぶ。
+UX デザインに関する 17 個のガイドライン。影響の評価から、ユーザーの注意を奪わない設計、メディアやフォントの最適化、テストまでが並ぶ。
 
 1. Identify, assess, disclose, review, and mitigate sustainability impacts（サステナビリティへの影響を特定、評価、開示、見直し、軽減する）
 2. Understand user requirements or constraints（ユーザーの要件や制約を理解する）
@@ -142,11 +142,11 @@ UX デザインに関する17個のガイドライン。影響の評価から、
 
 ダークパターンやエンゲージメントを狙った設計を避けることが、サステナビリティの文脈で語られているのがおもしろい。
 
-見出しを読んでいて、このカテゴリは WCAG と重なる部分が多そうだと感じた。実際、WSG は付録の Considerations で、User Experience Design のカテゴリ全体をアクセシビリティに関係するものとして挙げている。17個のガイドラインすべてに Accessibility のタグもついている。わかりやすいナビゲーションを用意する、アニメーションを制御しやすくするといった項目は、アクセシビリティの文脈でもよく聞く話だ。WSG 自身も、WCAG と足並みをそろえていると書いている。それだけに、このカテゴリについて WCAG との違いを考えるのは難しい。
+見出しを読んでいて、このカテゴリは WCAG と重なる部分が多そうだと感じた。実際、WSG は付録の Considerations で、User Experience Design のカテゴリ全体をアクセシビリティに関係するものとして挙げている。17 個のガイドラインすべてに Accessibility のタグもついている。わかりやすいナビゲーションを用意する、アニメーションを制御しやすくするといった項目は、アクセシビリティの文脈でもよく聞く話だ。WSG 自身も、WCAG と足並みをそろえていると書いている。それだけに、このカテゴリについて WCAG との違いを考えるのは難しい。
 
 ### Web Development
 
-Web 開発に関する16個のガイドライン。僕の仕事にいちばん近いカテゴリだ。
+Web 開発に関する 16 個のガイドライン。僕の仕事にいちばん近いカテゴリだ。
 
 1. Set goals based on performance and energy impact（パフォーマンスとエネルギーへの影響にもとづいて目標を定める）
 2. Minify and remove unused code（コードを minify し、使われていないコードを取り除く）
@@ -165,11 +165,11 @@ Web 開発に関する16個のガイドライン。僕の仕事にいちばん�
 15. Use the latest stable language version（言語の最新の安定版を使う）
 16. Reduce the number and complexity of database queries（データベースクエリの数と複雑さを減らす）
 
-パフォーマンス改善としてふだんやっていることと重なる項目が多い。一方で、サードパーティや依存パッケージを自分たちの責任として扱うという5番や12番は、パフォーマンスとは別の視点だと感じた。
+パフォーマンス改善としてふだんやっていることと重なる項目が多い。一方で、サードパーティや依存パッケージを自分たちの責任として扱うという 5 番や 12 番は、パフォーマンスとは別の視点だと感じた。
 
 ### Hosting, Infrastructure, and Systems
 
-ホスティングやインフラに関する12個のガイドライン。
+ホスティングやインフラに関する 12 個のガイドライン。
 
 1. Use sustainable hosting（持続可能なホスティングを使う）
 2. Optimize caching and support offline access（キャッシュを最適化し、オフラインでのアクセスをサポートする）
@@ -186,7 +186,7 @@ Web 開発に関する16個のガイドライン。僕の仕事にいちばん�
 
 ### Business Strategy and Product Management
 
-事業戦略とプロダクトマネジメントに関する26個のガイドライン。4つのなかで最も数が多い。
+事業戦略とプロダクトマネジメントに関する 26 個のガイドライン。4 つのなかで最も数が多い。
 
 1. Implement practices around ethics, sustainability, and responsible data use（倫理、サステナビリティ、責任あるデータ利用の慣行を実践する）
 2. Assign a sustainability advocate（サステナビリティの推進役を置く）
@@ -196,7 +196,7 @@ Web 開発に関する16個のガイドライン。僕の仕事にいちばん�
 6. Define clear organizational sustainability goals and metrics（組織としての明確なサステナビリティの目標と指標を定める）
 7. Validate web sustainability efforts through external verification（外部の検証で Web サステナビリティの取り組みを確かめる）
 8. Ensure transparent sustainability reporting（透明性のあるサステナビリティ報告を行う）
-9. Create one or more impact business models（インパクトを生むビジネスモデルを1つ以上つくる）
+9. Create one or more impact business models（インパクトを生むビジネスモデルを 1 つ以上つくる）
 10. Follow a product management and maintenance strategy（プロダクトの管理とメンテナンスの戦略に従う）
 11. Implement continuous improvement procedures（継続的な改善の手順を実施する）
 12. Document updates and evolutions（更新や変遷を文書化する）
@@ -215,13 +215,13 @@ Web 開発に関する16個のガイドライン。僕の仕事にいちばん�
 25. Use and contribute to open source（オープンソースを使い、貢献する）
 26. Create a business continuity and disaster recovery plan（事業継続と災害復旧の計画をつくる）
 
-生活賃金や意思決定の共有、フィランソロピーまで含まれていて、Web のガイドラインという言葉から想像していた範囲をだいぶ超えている。PPP の people と prosperity にあたる部分なのだと思う。13番の、そもそもそのプロダクトが必要かどうかを評価するという項目も目を引いた。
+生活賃金や意思決定の共有、フィランソロピーまで含まれていて、Web のガイドラインという言葉から想像していた範囲をだいぶ超えている。PPP の people と prosperity にあたる部分なのだと思う。13 番の、そもそもそのプロダクトが必要かどうかを評価するという項目も目を引いた。
 
 ### Considerations とそのほか
 
 ガイドラインのあとには、アクセシビリティ、プライバシー、セキュリティに関係するガイドラインを整理した Considerations、用語集の Glossary、謝辞、変更履歴が続く。
 
-補足資料として、各ガイドラインの影響を people、planet、prosperity の3つの観点で評価した [WSG Impact Ratings](https://www.w3.org/TR/wsg-ir/) もある。
+補足資料として、各ガイドラインの影響を people、planet、prosperity の 3 つの観点で評価した [WSG Impact Ratings](https://www.w3.org/TR/wsg-ir/) もある。
 
 ## 見出しを読んでのまとめ
 
