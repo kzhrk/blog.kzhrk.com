@@ -1,0 +1,34 @@
+name: refresh-x-token
+
+# X のリフレッシュトークンは使わないまま約 6 か月で失効する。
+# 記事を書かない期間が続いても切れないよう、月に 1 回更新する。
+on:
+  schedule:
+    - cron: "17 3 1 * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    # リフレッシュトークンは 1 回しか使えないので、更新する処理を同時に走らせない
+    concurrency:
+      group: x-token
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - name: Setup
+        uses: $/.github/workflows/setup
+      - name: Refresh token
+        run: pnpm refresh-x-token
+        env:
+          X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
+          X_CLIENT_SECRET: ${{ secrets.X_CLIENT_SECRET }}
+          X_REFRESH_TOKEN: ${{ secrets.X_REFRESH_TOKEN }}
+          # 新しいリフレッシュトークンを Secrets に書き戻すためのトークン
+          GH_TOKEN: ${{ secrets.SECRETS_WRITE_TOKEN }}
