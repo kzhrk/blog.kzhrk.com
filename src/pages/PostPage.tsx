@@ -9,10 +9,6 @@ import styles from "./PostPage.module.css";
 
 export function PostPage({ post }: { post: PostPageData }) {
 	const url = `${SITE_URL}/posts/${post.slug}`;
-	const dateTimeValue =
-		typeof post.metadata.date === "string"
-			? post.metadata.date
-			: post.metadata.date.toISOString().split("T")[0];
 
 	return (
 		<article className={styles.post}>
@@ -22,7 +18,7 @@ export function PostPage({ post }: { post: PostPageData }) {
 
 			<header className={styles.postHead}>
 				<div className={styles.postMeta}>
-					<time className={typography.metaEn} dateTime={dateTimeValue}>
+					<time className={typography.metaEn} dateTime={post.metadata.date}>
 						{post.formattedDate}
 					</time>
 				</div>

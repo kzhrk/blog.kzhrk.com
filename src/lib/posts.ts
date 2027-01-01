@@ -1,6 +1,6 @@
 import { format, parseISO } from "date-fns";
-import matter from "gray-matter";
-import type { Metadata, Post, PostSummary } from "@/types";
+import type { Post, PostSummary } from "@/types";
+import { parseFrontmatter } from "./frontmatter";
 import { parseMarkdown } from "./markdown";
 import { postFilenames, postFiles } from "./postFiles";
 import { filenameToSlug } from "./slug";
@@ -9,9 +9,8 @@ function slugToFilename(slug: string): string {
 	return slug.replace(/\//g, "-");
 }
 
-function formatDate(dateValue: string | Date): string {
-	const date = typeof dateValue === "string" ? parseISO(dateValue) : dateValue;
-	return format(date, "yyyy年M月d日");
+function formatDate(date: string): string {
+	return format(parseISO(date), "yyyy年M月d日");
 }
 
 export async function getPost(slug: string): Promise<Post | null> {
@@ -19,8 +18,7 @@ export async function getPost(slug: string): Promise<Post | null> {
 	if (file === undefined) return null;
 
 	try {
-		const { data, content } = matter(file);
-		const metadata = data as Metadata;
+		const { data: metadata, content } = parseFrontmatter(file);
 
 		const html = await parseMarkdown(content);
 		const path = `/${slug}`;
@@ -43,8 +41,7 @@ export async function getAllPosts(): Promise<PostSummary[]> {
 		const posts: PostSummary[] = [];
 
 		for (const file of postFilenames.toReversed()) {
-			const { data } = matter(postFiles[file]);
-			const metadata = data as Metadata;
+			const { data: metadata } = parseFrontmatter(postFiles[file]);
 
 			const slug = filenameToSlug(file);
 			posts.push({

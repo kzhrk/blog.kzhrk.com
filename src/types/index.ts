@@ -1,6 +1,6 @@
 export interface Metadata {
 	title: string;
-	date: string | Date;
+	date: string;
 	tags?: string[];
 	summary?: string;
 }

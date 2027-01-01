@@ -1,6 +1,5 @@
 import { format, parseISO } from "date-fns";
-import matter from "gray-matter";
-import type { Metadata } from "@/types";
+import { parseFrontmatter } from "./frontmatter";
 import { postFilenames, postFiles } from "./postFiles";
 import { filenameToSlug } from "./slug";
 
@@ -37,22 +36,15 @@ function buildDescription(body: string): string {
 	return `${body.slice(0, 120)}…`;
 }
 
-function formatDate(value: string | Date): string {
-	const date = typeof value === "string" ? parseISO(value) : value;
-	return format(date, "yyyy年M月d日");
-}
-
-function toIsoDate(value: string | Date): string {
-	const date = typeof value === "string" ? parseISO(value) : value;
-	return format(date, "yyyy-MM-dd");
+function formatDate(date: string): string {
+	return format(parseISO(date), "yyyy年M月d日");
 }
 
 export async function buildChatbotCorpus(): Promise<ChatbotCorpusEntry[]> {
 	const entries: ChatbotCorpusEntry[] = [];
 
 	for (const file of postFilenames) {
-		const { data, content } = matter(postFiles[file]);
-		const metadata = data as Metadata;
+		const { data: metadata, content } = parseFrontmatter(postFiles[file]);
 
 		const slug = filenameToSlug(file);
 		const stripped = stripMarkdown(content);
@@ -65,7 +57,7 @@ export async function buildChatbotCorpus(): Promise<ChatbotCorpusEntry[]> {
 			slug,
 			path: `/${slug}`,
 			title: metadata.title,
-			date: toIsoDate(metadata.date),
+			date: metadata.date,
 			formattedDate: formatDate(metadata.date),
 			tags: metadata.tags ?? [],
 			description: metadata.summary?.trim() || buildDescription(stripped),
