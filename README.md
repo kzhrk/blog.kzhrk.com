@@ -72,7 +72,7 @@ Set the following environment variables in `.env` or GitHub Secrets:
 
 ### Posting new articles to X
 
-When a push to `main` adds a file under `posts/`, the `deploy` workflow posts its title and URL to X ([@kzhrk0430](https://x.com/kzhrk0430)) after the deploy succeeds. Drafts (`draft: true`) are skipped.
+When a push to `main` adds a file under `posts/`, the `deploy` workflow posts its title and URL to X ([@kzhrk0430](https://x.com/kzhrk0430)) after the deploy succeeds.
 
 X apps created on or after December 1, 2026 cannot use OAuth 1.0a, so the script uses OAuth 2.0 (Authorization Code Flow with PKCE). Access tokens expire after 2 hours and refresh tokens are single-use, so every run exchanges the refresh token and writes the new one back to GitHub Secrets.
 

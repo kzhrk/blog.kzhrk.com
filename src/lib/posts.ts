@@ -46,8 +46,6 @@ export async function getAllPosts(): Promise<PostSummary[]> {
 			const { data } = matter(postFiles[file]);
 			const metadata = data as Metadata;
 
-			if (metadata.draft) continue;
-
 			const slug = filenameToSlug(file);
 			posts.push({
 				...metadata,

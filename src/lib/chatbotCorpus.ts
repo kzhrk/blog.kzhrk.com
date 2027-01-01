@@ -54,8 +54,6 @@ export async function buildChatbotCorpus(): Promise<ChatbotCorpusEntry[]> {
 		const { data, content } = matter(postFiles[file]);
 		const metadata = data as Metadata;
 
-		if (metadata.draft) continue;
-
 		const slug = filenameToSlug(file);
 		const stripped = stripMarkdown(content);
 		const body =

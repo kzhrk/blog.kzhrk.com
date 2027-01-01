@@ -117,14 +117,6 @@ describe("posts", () => {
 			expect(post.formattedDate).toBeDefined();
 		});
 
-		it("下書き記事は含まれない", async () => {
-			const posts = await getAllPosts();
-
-			for (const post of posts) {
-				expect(post.draft).not.toBe(true);
-			}
-		});
-
 		it("パスが正しい形式である", async () => {
 			const posts = await getAllPosts();
 
