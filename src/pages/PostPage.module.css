@@ -135,11 +135,15 @@
 	margin: 0.4em 0;
 }
 
-.html ul li {
+.html ul > li {
 	list-style-type: disc;
 }
 
-.html ul li::marker {
+.html ol > li {
+	list-style-type: decimal;
+}
+
+.html li::marker {
 	color: var(--ink-muted);
 }
 
