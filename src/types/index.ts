@@ -2,7 +2,6 @@ export interface Metadata {
 	title: string;
 	date: string | Date;
 	tags?: string[];
-	draft?: boolean;
 	summary?: string;
 }
 

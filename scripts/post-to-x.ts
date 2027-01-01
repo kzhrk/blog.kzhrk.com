@@ -76,10 +76,6 @@ async function main(files: string[]): Promise<void> {
 	const texts: string[] = [];
 	for (const file of files) {
 		const { data } = matter(await readFile(file, "utf8"));
-		if (data.draft) {
-			console.log(`スキップ（下書き）: ${file}`);
-			continue;
-		}
 		if (typeof data.title !== "string" || data.title === "") {
 			throw new Error(`${file} に title がありません`);
 		}
